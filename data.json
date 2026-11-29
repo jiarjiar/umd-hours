@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T09:41:13.547931",
-  "generated_at_readable": "2026-11-29 09:41:13 ",
+  "generated_at": "2026-11-29T21:31:12.662161",
+  "generated_at_readable": "2026-11-29 21:31:12 ",
   "week_dates": [
     {
       "date": "2026-11-23",
@@ -33,7 +33,7 @@
   ],
   "natatorium": {
     "source": "https://recwell.umd.edu/facility-alerts",
-    "last_updated": "2026-11-29T09:41:13.705098",
+    "last_updated": "2026-11-29T21:31:12.865457",
     "alerts": [],
     "tables": [
       {
@@ -68,7 +68,7 @@
             "November 23": "2pm to 10pm",
             "November 24": "2pm to 7pm",
             "November 25 to November 28": "Closed",
-            "November 29": "Closed"
+            "November 29": "6pm to 10pm"
           },
           {
             "facility": "Adventure Program Rental Desk (ERC)",
@@ -259,7 +259,7 @@
   "dining_halls": {
     "source": "UMD Dining Halls",
     "url": "https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=479022338",
-    "last_updated": "2026-11-29T09:41:14.485411",
+    "last_updated": "2026-11-29T21:31:13.478507",
     "week_of": "11/23 - 12/6",
     "venues": [
       {
@@ -426,7 +426,7 @@
   "cafes": {
     "source": "UMD Cafes",
     "url": "https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=2021515491",
-    "last_updated": "2026-11-29T09:41:15.019416",
+    "last_updated": "2026-11-29T21:31:14.327723",
     "week_of": "11/23 - 11/29",
     "venues": [
       {
@@ -602,7 +602,7 @@
   "stamp": {
     "source": "UMD Stamp Dining",
     "url": "https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=57096019",
-    "last_updated": "2026-11-29T09:41:15.576395",
+    "last_updated": "2026-11-29T21:31:14.906425",
     "week_of": "11/23 - 12/6",
     "venues": [
       {
