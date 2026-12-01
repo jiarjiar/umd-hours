@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T10:51:12.464104",
-  "generated_at_readable": "2026-11-30 10:51:12 ",
+  "generated_at": "2026-12-01T04:20:45.022948",
+  "generated_at_readable": "2026-12-01 04:20:45 ",
   "week_dates": [
     {
       "date": "2026-11-30",
@@ -33,126 +33,13 @@
   ],
   "natatorium": {
     "source": "https://recwell.umd.edu/facility-alerts",
-    "last_updated": "2026-11-30T10:51:12.692154",
-    "alerts": [],
-    "tables": [
-      {
-        "headers": [
-          "Facility",
-          "November 22",
-          "November 23",
-          "November 24",
-          "November 25 to November 28",
-          "November 29"
-        ],
-        "rows": [
-          {
-            "facility": "Eppley Recreation Center (ERC)",
-            "November 22": "10am to 10pm",
-            "November 23": "6am to 10pm",
-            "November 24": "6am to 7pm",
-            "November 25 to November 28": "Closed",
-            "November 29": "10am to 12am"
-          },
-          {
-            "facility": "Natatorium (ERC)",
-            "November 22": "10am to 9pm",
-            "November 23": "6am to 9pm",
-            "November 24": "6am to 6:30pm",
-            "November 25 to November 28": "Closed",
-            "November 29": "10am to 9pm"
-          },
-          {
-            "facility": "Bouldering Zone (ERC)",
-            "November 22": "2pm to 10pm",
-            "November 23": "2pm to 10pm",
-            "November 24": "2pm to 7pm",
-            "November 25 to November 28": "Closed",
-            "November 29": "6pm to 10pm"
-          },
-          {
-            "facility": "Adventure Program Rental Desk (ERC)",
-            "November 22": "Closed",
-            "November 23": "4pm to 6pm",
-            "November 24": "4pm to 6pm",
-            "November 25 to November 28": "Closed",
-            "November 29": "Closed"
-          },
-          {
-            "facility": "Bike Shop (Cole Student Activities Building)",
-            "November 22": "Closed",
-            "November 23": "12pm to 6pm",
-            "November 24": "12pm to 6pm",
-            "November 25 to November 28": "Closed",
-            "November 29": "Closed"
-          },
-          {
-            "facility": "Reckord Armory",
-            "November 22": "Closed",
-            "November 23": "Closed",
-            "November 24": "Closed",
-            "November 25 to November 28": "Closed",
-            "November 29": "Closed"
-          },
-          {
-            "facility": "Ritchie Coliseum",
-            "November 22": "10am to 8pm",
-            "November 23": "6am to 7pm",
-            "November 24": "Closed",
-            "November 25 to November 28": "Closed",
-            "November 29": "Closed"
-          },
-          {
-            "facility": "School of Public Health Fitness Center",
-            "November 22": "Closed",
-            "November 23": "6am to 7pm",
-            "November 24": "Closed",
-            "November 25 to November 28": "Closed",
-            "November 29": "Closed"
-          },
-          {
-            "facility": "School of Public Health Weight Room",
-            "November 22": "Closed",
-            "November 23": "Closed",
-            "November 24": "Closed",
-            "November 25 to November 28": "Closed",
-            "November 29": "Closed"
-          },
-          {
-            "facility": "School of Public Health Gym (Volleyball Open Rec)",
-            "November 22": "Closed",
-            "November 23": "Closed",
-            "November 24": "Closed",
-            "November 25 to November 28": "Closed",
-            "November 29": "Closed"
-          },
-          {
-            "facility": "Severn Building Fitness Center, morning hours",
-            "November 22": "Closed",
-            "November 23": "11am to 1:30pm",
-            "November 24": "11am to 1:30pm",
-            "November 25 to November 28": "Closed",
-            "November 29": "Closed"
-          },
-          {
-            "facility": "Severn Building Fitness Center, afternoon hours",
-            "November 22": "Closed",
-            "November 23": "2pm to 6pm",
-            "November 24": "2pm to 6pm",
-            "November 25 to November 28": "Closed",
-            "November 29": "Closed"
-          },
-          {
-            "facility": "Terps Esports Center",
-            "November 22": "2pm to 10pm",
-            "November 23": "2pm to 10pm",
-            "November 24": "2pm to 7pm",
-            "November 25 to November 28": "Closed",
-            "November 29": "2pm to 12am"
-          }
-        ]
-      }
+    "last_updated": "2026-12-01T04:20:45.353131",
+    "alerts": [
+      "The Eppley Recreation Center Natatorium is closed for a swim meet on the following dates and times:",
+      "Thursday, December 3:2pm to close · Friday, December 4:all day · Saturday, December 5:all day · Sunday, December 6:all day",
+      "This closure includes the 50 meter pool, instructional pool, sauna, and steam room. The Natatorium will reopen to RecWell members at 6am on Monday, December 7."
     ],
+    "tables": [],
     "weekly_hours": [
       {
         "date": "2026-11-30",
@@ -259,7 +146,7 @@
   "dining_halls": {
     "source": "UMD Dining Halls",
     "url": "https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=479022338",
-    "last_updated": "2026-11-30T10:51:13.377858",
+    "last_updated": "2026-12-01T04:20:46.120738",
     "week_of": "11/30 - 12/13",
     "venues": [
       {
@@ -426,7 +313,7 @@
   "cafes": {
     "source": "UMD Cafes",
     "url": "https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=2021515491",
-    "last_updated": "2026-11-30T10:51:14.068864",
+    "last_updated": "2026-12-01T04:20:46.852750",
     "week_of": "11/30 - 12/6",
     "venues": [
       {
@@ -602,7 +489,7 @@
   "stamp": {
     "source": "UMD Stamp Dining",
     "url": "https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=57096019",
-    "last_updated": "2026-11-30T10:51:14.709418",
+    "last_updated": "2026-12-01T04:20:47.584730",
     "week_of": "11/30 - 12/13",
     "venues": [
       {
