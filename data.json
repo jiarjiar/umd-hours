@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T10:49:11.821980",
-  "generated_at_readable": "2026-12-07 10:49:11 ",
+  "generated_at": "2026-12-08T03:16:22.001284",
+  "generated_at_readable": "2026-12-08 03:16:22 ",
   "week_dates": [
     {
       "date": "2026-12-07",
@@ -33,10 +33,11 @@
   ],
   "natatorium": {
     "source": "https://recwell.umd.edu/facility-alerts",
-    "last_updated": "2026-12-07T10:49:11.973459",
+    "last_updated": "2026-12-08T03:16:22.522536",
     "alerts": [
       "The Eppley Recreation Center Natatorium is closed for a swim meet on the following dates and times:",
-      "This closure includes the 50 meter pool, instructional pool, sauna, and steam room. The Natatorium will reopen to RecWell members at 6am on Monday, December 7."
+      "Thursday, December 10:2pm to close · Friday, December 11:all day · Saturday, December 12:all day · Sunday, December 13:all day",
+      "This closure includes the 50 meter pool, instructional pool, sauna, and steam room. The Natatorium will reopen to RecWell members at 6am on Monday, December 14."
     ],
     "tables": [],
     "weekly_hours": [
@@ -140,14 +141,12 @@
       }
     ],
     "regular_hours_note": "常规时间 Regular: Natatorium 6am-8pm · Outdoor Aquatic Center 10am-8pm",
-    "expired_alerts": [
-      "Thursday, December 3:2pm to close · Friday, December 4:all day · Saturday, December 5:all day · Sunday, December 6:all day"
-    ]
+    "expired_alerts": []
   },
   "dining_halls": {
     "source": "UMD Dining Halls",
     "url": "https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=479022338",
-    "last_updated": "2026-12-07T10:49:13.343036",
+    "last_updated": "2026-12-08T03:16:23.505331",
     "week_of": "12/7 - 12/20",
     "venues": [
       {
@@ -314,7 +313,7 @@
   "cafes": {
     "source": "UMD Cafes",
     "url": "https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=2021515491",
-    "last_updated": "2026-12-07T10:49:14.400773",
+    "last_updated": "2026-12-08T03:16:24.160329",
     "week_of": "12/7 - 12/13",
     "venues": [
       {
@@ -490,7 +489,7 @@
   "stamp": {
     "source": "UMD Stamp Dining",
     "url": "https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=57096019",
-    "last_updated": "2026-12-07T10:49:14.936398",
+    "last_updated": "2026-12-08T03:16:24.779420",
     "week_of": "12/7 - 12/20",
     "venues": [
       {
