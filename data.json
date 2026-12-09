@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T03:16:22.001284",
-  "generated_at_readable": "2026-12-08 03:16:22 ",
+  "generated_at": "2026-12-09T00:28:15.758888",
+  "generated_at_readable": "2026-12-09 00:28:15 ",
   "week_dates": [
     {
       "date": "2026-12-07",
@@ -33,7 +33,7 @@
   ],
   "natatorium": {
     "source": "https://recwell.umd.edu/facility-alerts",
-    "last_updated": "2026-12-08T03:16:22.522536",
+    "last_updated": "2026-12-09T00:28:16.296174",
     "alerts": [
       "The Eppley Recreation Center Natatorium is closed for a swim meet on the following dates and times:",
       "Thursday, December 10:2pm to close · Friday, December 11:all day · Saturday, December 12:all day · Sunday, December 13:all day",
@@ -146,7 +146,7 @@
   "dining_halls": {
     "source": "UMD Dining Halls",
     "url": "https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=479022338",
-    "last_updated": "2026-12-08T03:16:23.505331",
+    "last_updated": "2026-12-09T00:28:17.186753",
     "week_of": "12/7 - 12/20",
     "venues": [
       {
@@ -313,7 +313,7 @@
   "cafes": {
     "source": "UMD Cafes",
     "url": "https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=2021515491",
-    "last_updated": "2026-12-08T03:16:24.160329",
+    "last_updated": "2026-12-09T00:28:17.794830",
     "week_of": "12/7 - 12/13",
     "venues": [
       {
@@ -489,7 +489,7 @@
   "stamp": {
     "source": "UMD Stamp Dining",
     "url": "https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=57096019",
-    "last_updated": "2026-12-08T03:16:24.779420",
+    "last_updated": "2026-12-09T00:28:18.426310",
     "week_of": "12/7 - 12/20",
     "venues": [
       {
