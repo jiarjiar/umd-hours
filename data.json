@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T11:05:11.647580",
-  "generated_at_readable": "2026-12-15 11:05:11 ",
+  "generated_at": "2026-12-16T06:51:57.567195",
+  "generated_at_readable": "2026-12-16 06:51:57 ",
   "week_dates": [
     {
       "date": "2026-12-14",
@@ -33,9 +33,226 @@
   ],
   "natatorium": {
     "source": "https://recwell.umd.edu/facility-alerts",
-    "last_updated": "2026-12-15T11:05:11.868309",
+    "last_updated": "2026-12-16T06:51:57.951294",
     "alerts": [],
-    "tables": [],
+    "tables": [
+      {
+        "headers": [
+          "Facility",
+          "December 15",
+          "December 16",
+          "December 17",
+          "December 18",
+          "December 19"
+        ],
+        "rows": [
+          {
+            "facility": "Eppley Recreation Center (ERC)",
+            "December 15": "6am to 10pm",
+            "December 16": "6am to 10pm",
+            "December 17": "6am to 10pm",
+            "December 18": "6am to 8pm",
+            "December 19": "8am to 8pm"
+          },
+          {
+            "facility": "Natatorium (ERC)",
+            "December 15": "6am to 9:30pm",
+            "December 16": "6am to 9:30pm",
+            "December 17": "6am to 9:30pm",
+            "December 18": "6am to 7:30pm",
+            "December 19": "8am to 7:30pm"
+          },
+          {
+            "facility": "Bouldering Zone (ERC)",
+            "December 15": "2pm to 10pm",
+            "December 16": "2pm to 10pm",
+            "December 17": "2pm to 10pm",
+            "December 18": "2pm to 10pm",
+            "December 19": "2pm to 8pm"
+          },
+          {
+            "facility": "Ritchie Coliseum",
+            "December 15": "6am to 9pm",
+            "December 16": "6am to 9pm",
+            "December 17": "6am to 9pm",
+            "December 18": "closed",
+            "December 19": "closed"
+          },
+          {
+            "facility": "Severn Building Fitness Center",
+            "December 15": "11am to 6pm",
+            "December 16": "11am to 6pm",
+            "December 17": "11am to 6pm",
+            "December 18": "11am to 6pm",
+            "December 19": "closed"
+          },
+          {
+            "facility": "Terps Esports Center",
+            "December 15": "2pm to 10pm",
+            "December 16": "2pm to 10pm",
+            "December 17": "2pm to 10pm",
+            "December 18": "2pm to 8pm",
+            "December 19": "2pm to 8pm"
+          },
+          {
+            "facility": "Adventure Program Rental Desk (ERC)",
+            "December 15": "closed",
+            "December 16": "closed",
+            "December 17": "closed",
+            "December 18": "closed",
+            "December 19": "closed"
+          },
+          {
+            "facility": "Bike Shop (Cole Student Activities Building)",
+            "December 15": "closed",
+            "December 16": "closed",
+            "December 17": "closed",
+            "December 18": "closed",
+            "December 19": "closed"
+          },
+          {
+            "facility": "Reckord Armory",
+            "December 15": "closed",
+            "December 16": "closed",
+            "December 17": "closed",
+            "December 18": "closed",
+            "December 19": "closed"
+          },
+          {
+            "facility": "School of Public Health Fitness Center",
+            "December 15": "closed",
+            "December 16": "closed",
+            "December 17": "closed",
+            "December 18": "closed",
+            "December 19": "closed"
+          },
+          {
+            "facility": "School of Public Health Weight Room",
+            "December 15": "closed",
+            "December 16": "closed",
+            "December 17": "closed",
+            "December 18": "closed",
+            "December 19": "closed"
+          },
+          {
+            "facility": "School of Public Health Gym (Volleyball Open Rec)",
+            "December 15": "closed",
+            "December 16": "closed",
+            "December 17": "closed",
+            "December 18": "closed",
+            "December 19": "closed"
+          }
+        ]
+      },
+      {
+        "headers": [
+          "Facility",
+          "December 20",
+          "December 21",
+          "December 22",
+          "December 23",
+          "December 24 to January 3"
+        ],
+        "rows": [
+          {
+            "facility": "Eppley Recreation Center (ERC)",
+            "December 20": "10am to 8pm",
+            "December 21": "6am to 7pm",
+            "December 22": "6am to 7pm",
+            "December 23": "6am to 7pm",
+            "December 24 to January 3": "closed"
+          },
+          {
+            "facility": "Natatorium (ERC)",
+            "December 20": "10am to 7:30pm",
+            "December 21": "6am to 6:30pm",
+            "December 22": "6am to 6:30pm",
+            "December 23": "6am to 6:30pm",
+            "December 24 to January 3": "closed"
+          },
+          {
+            "facility": "Bouldering Zone (ERC)",
+            "December 20": "2pm to 8pm",
+            "December 21": "2pm to 7pm",
+            "December 22": "2pm to 7pm",
+            "December 23": "2pm to 7pm",
+            "December 24 to January 3": "closed"
+          },
+          {
+            "facility": "Severn Building Fitness Center",
+            "December 20": "closed",
+            "December 21": "11am to 6pm",
+            "December 22": "11am to 6pm",
+            "December 23": "11am to 6pm",
+            "December 24 to January 3": "closed"
+          },
+          {
+            "facility": "Terps Esports Center",
+            "December 20": "2pm to 8pm",
+            "December 21": "2pm to 7pm",
+            "December 22": "2pm to 7pm",
+            "December 23": "2pm to 7pm",
+            "December 24 to January 3": "closed"
+          },
+          {
+            "facility": "Adventure Program Rental Desk (ERC)",
+            "December 20": "closed",
+            "December 21": "closed",
+            "December 22": "closed",
+            "December 23": "closed",
+            "December 24 to January 3": "closed"
+          },
+          {
+            "facility": "Bike Shop (Cole Student Activities Building)",
+            "December 20": "closed",
+            "December 21": "closed",
+            "December 22": "closed",
+            "December 23": "closed",
+            "December 24 to January 3": "closed"
+          },
+          {
+            "facility": "Reckord Armory",
+            "December 20": "closed",
+            "December 21": "closed",
+            "December 22": "closed",
+            "December 23": "closed",
+            "December 24 to January 3": "closed"
+          },
+          {
+            "facility": "Ritchie Coliseum",
+            "December 20": "closed",
+            "December 21": "closed",
+            "December 22": "closed",
+            "December 23": "closed",
+            "December 24 to January 3": "closed"
+          },
+          {
+            "facility": "School of Public Health Fitness Center",
+            "December 20": "closed",
+            "December 21": "closed",
+            "December 22": "closed",
+            "December 23": "closed",
+            "December 24 to January 3": "closed"
+          },
+          {
+            "facility": "School of Public Health Weight Room",
+            "December 20": "closed",
+            "December 21": "closed",
+            "December 22": "closed",
+            "December 23": "closed",
+            "December 24 to January 3": "closed"
+          },
+          {
+            "facility": "School of Public Health Gym (Volleyball)",
+            "December 20": "closed",
+            "December 21": "closed",
+            "December 22": "closed",
+            "December 23": "closed",
+            "December 24 to January 3": "closed"
+          }
+        ]
+      }
+    ],
     "weekly_hours": [
       {
         "date": "2026-12-14",
@@ -48,64 +265,64 @@
         "date": "2026-12-15",
         "day": "Tue",
         "week_number": 1,
-        "natatorium": "6am-8pm",
-        "outdoor_aquatic": "10am-8pm"
+        "natatorium": "6am to 9:30pm",
+        "outdoor_aquatic": "closed"
       },
       {
         "date": "2026-12-16",
         "day": "Wed",
         "week_number": 1,
-        "natatorium": "6am-8pm",
-        "outdoor_aquatic": "10am-8pm"
+        "natatorium": "6am to 9:30pm",
+        "outdoor_aquatic": "closed"
       },
       {
         "date": "2026-12-17",
         "day": "Thu",
         "week_number": 1,
-        "natatorium": "6am-8pm",
-        "outdoor_aquatic": "10am-8pm"
+        "natatorium": "6am to 9:30pm",
+        "outdoor_aquatic": "closed"
       },
       {
         "date": "2026-12-18",
         "day": "Fri",
         "week_number": 1,
-        "natatorium": "6am-8pm",
-        "outdoor_aquatic": "10am-8pm"
+        "natatorium": "6am to 7:30pm",
+        "outdoor_aquatic": "closed"
       },
       {
         "date": "2026-12-19",
         "day": "Sat",
         "week_number": 1,
-        "natatorium": "6am-8pm",
-        "outdoor_aquatic": "10am-8pm"
+        "natatorium": "8am to 7:30pm",
+        "outdoor_aquatic": "closed"
       },
       {
         "date": "2026-12-20",
         "day": "Sun",
         "week_number": 1,
-        "natatorium": "6am-8pm",
-        "outdoor_aquatic": "10am-8pm"
+        "natatorium": "10am to 7:30pm",
+        "outdoor_aquatic": "closed"
       },
       {
         "date": "2026-12-21",
         "day": "Mon",
         "week_number": 2,
-        "natatorium": "6am-8pm",
-        "outdoor_aquatic": "10am-8pm"
+        "natatorium": "6am to 6:30pm",
+        "outdoor_aquatic": "closed"
       },
       {
         "date": "2026-12-22",
         "day": "Tue",
         "week_number": 2,
-        "natatorium": "6am-8pm",
-        "outdoor_aquatic": "10am-8pm"
+        "natatorium": "6am to 6:30pm",
+        "outdoor_aquatic": "closed"
       },
       {
         "date": "2026-12-23",
         "day": "Wed",
         "week_number": 2,
-        "natatorium": "6am-8pm",
-        "outdoor_aquatic": "10am-8pm"
+        "natatorium": "6am to 6:30pm",
+        "outdoor_aquatic": "closed"
       },
       {
         "date": "2026-12-24",
@@ -137,16 +354,12 @@
       }
     ],
     "regular_hours_note": "常规时间 Regular: Natatorium 6am-8pm · Outdoor Aquatic Center 10am-8pm",
-    "expired_alerts": [
-      "The Eppley Recreation Center Natatorium is closed for a swim meet on the following dates and times:",
-      "Thursday, December 10:2pm to close · Friday, December 11:all day · Saturday, December 12:all day · Sunday, December 13:all day",
-      "This closure includes the 50 meter pool, instructional pool, sauna, and steam room. The Natatorium will reopen to RecWell members at 6am on Monday, December 14."
-    ]
+    "expired_alerts": []
   },
   "dining_halls": {
     "source": "UMD Dining Halls",
     "url": "https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=479022338",
-    "last_updated": "2026-12-15T11:05:12.711121",
+    "last_updated": "2026-12-16T06:51:58.874144",
     "week_of": "12/14 - 12/27",
     "venues": [
       {
@@ -313,7 +526,7 @@
   "cafes": {
     "source": "UMD Cafes",
     "url": "https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=2021515491",
-    "last_updated": "2026-12-15T11:05:13.277923",
+    "last_updated": "2026-12-16T06:51:59.430555",
     "week_of": "12/14 - 12/20",
     "venues": [
       {
@@ -489,7 +702,7 @@
   "stamp": {
     "source": "UMD Stamp Dining",
     "url": "https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=57096019",
-    "last_updated": "2026-12-15T11:05:13.885416",
+    "last_updated": "2026-12-16T06:51:59.955906",
     "week_of": "12/14 - 12/27",
     "venues": [
       {
