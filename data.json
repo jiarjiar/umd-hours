@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-20T18:04:52.176748",
-  "generated_at_readable": "2026-12-20 18:04:52 ",
+  "generated_at": "2026-12-21T08:11:24.383860",
+  "generated_at_readable": "2026-12-21 08:11:24 ",
   "week_dates": [
     {
-      "date": "2026-12-14",
+      "date": "2026-12-21",
       "day": "Mon"
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-22",
       "day": "Tue"
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-23",
       "day": "Wed"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-24",
       "day": "Thu"
     },
     {
-      "date": "2026-12-18",
+      "date": "2026-12-25",
       "day": "Fri"
     },
     {
-      "date": "2026-12-19",
+      "date": "2026-12-26",
       "day": "Sat"
     },
     {
-      "date": "2026-12-20",
+      "date": "2026-12-27",
       "day": "Sun"
     }
   ],
   "natatorium": {
     "source": "https://recwell.umd.edu/facility-alerts",
-    "last_updated": "2026-12-20T18:04:53.002356",
+    "last_updated": "2026-12-21T08:11:24.733633",
     "alerts": [],
     "tables": [
       {
@@ -255,98 +255,98 @@
     ],
     "weekly_hours": [
       {
-        "date": "2026-12-14",
-        "day": "Mon",
-        "week_number": 1,
-        "natatorium": "6am-8pm",
-        "outdoor_aquatic": "10am-8pm"
-      },
-      {
-        "date": "2026-12-15",
-        "day": "Tue",
-        "week_number": 1,
-        "natatorium": "6am to 9:30pm",
-        "outdoor_aquatic": "closed"
-      },
-      {
-        "date": "2026-12-16",
-        "day": "Wed",
-        "week_number": 1,
-        "natatorium": "6am to 9:30pm",
-        "outdoor_aquatic": "closed"
-      },
-      {
-        "date": "2026-12-17",
-        "day": "Thu",
-        "week_number": 1,
-        "natatorium": "6am to 9:30pm",
-        "outdoor_aquatic": "closed"
-      },
-      {
-        "date": "2026-12-18",
-        "day": "Fri",
-        "week_number": 1,
-        "natatorium": "6am to 7:30pm",
-        "outdoor_aquatic": "closed"
-      },
-      {
-        "date": "2026-12-19",
-        "day": "Sat",
-        "week_number": 1,
-        "natatorium": "8am to 7:30pm",
-        "outdoor_aquatic": "closed"
-      },
-      {
-        "date": "2026-12-20",
-        "day": "Sun",
-        "week_number": 1,
-        "natatorium": "10am to 7:30pm",
-        "outdoor_aquatic": "closed"
-      },
-      {
         "date": "2026-12-21",
         "day": "Mon",
-        "week_number": 2,
+        "week_number": 1,
         "natatorium": "6am to 6:30pm",
         "outdoor_aquatic": "closed"
       },
       {
         "date": "2026-12-22",
         "day": "Tue",
-        "week_number": 2,
+        "week_number": 1,
         "natatorium": "6am to 6:30pm",
         "outdoor_aquatic": "closed"
       },
       {
         "date": "2026-12-23",
         "day": "Wed",
-        "week_number": 2,
+        "week_number": 1,
         "natatorium": "6am to 6:30pm",
         "outdoor_aquatic": "closed"
       },
       {
         "date": "2026-12-24",
         "day": "Thu",
-        "week_number": 2,
+        "week_number": 1,
         "natatorium": "6am-8pm",
         "outdoor_aquatic": "10am-8pm"
       },
       {
         "date": "2026-12-25",
         "day": "Fri",
-        "week_number": 2,
+        "week_number": 1,
         "natatorium": "6am-8pm",
         "outdoor_aquatic": "10am-8pm"
       },
       {
         "date": "2026-12-26",
         "day": "Sat",
-        "week_number": 2,
+        "week_number": 1,
         "natatorium": "6am-8pm",
         "outdoor_aquatic": "10am-8pm"
       },
       {
         "date": "2026-12-27",
+        "day": "Sun",
+        "week_number": 1,
+        "natatorium": "6am-8pm",
+        "outdoor_aquatic": "10am-8pm"
+      },
+      {
+        "date": "2026-12-28",
+        "day": "Mon",
+        "week_number": 2,
+        "natatorium": "6am-8pm",
+        "outdoor_aquatic": "10am-8pm"
+      },
+      {
+        "date": "2026-12-29",
+        "day": "Tue",
+        "week_number": 2,
+        "natatorium": "6am-8pm",
+        "outdoor_aquatic": "10am-8pm"
+      },
+      {
+        "date": "2026-12-30",
+        "day": "Wed",
+        "week_number": 2,
+        "natatorium": "6am-8pm",
+        "outdoor_aquatic": "10am-8pm"
+      },
+      {
+        "date": "2026-12-31",
+        "day": "Thu",
+        "week_number": 2,
+        "natatorium": "6am-8pm",
+        "outdoor_aquatic": "10am-8pm"
+      },
+      {
+        "date": "2027-01-01",
+        "day": "Fri",
+        "week_number": 2,
+        "natatorium": "6am-8pm",
+        "outdoor_aquatic": "10am-8pm"
+      },
+      {
+        "date": "2027-01-02",
+        "day": "Sat",
+        "week_number": 2,
+        "natatorium": "6am-8pm",
+        "outdoor_aquatic": "10am-8pm"
+      },
+      {
+        "date": "2027-01-03",
         "day": "Sun",
         "week_number": 2,
         "natatorium": "6am-8pm",
@@ -359,59 +359,59 @@
   "dining_halls": {
     "source": "UMD Dining Halls",
     "url": "https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=479022338",
-    "last_updated": "2026-12-20T18:04:53.628476",
-    "week_of": "12/14 - 12/27",
+    "last_updated": "2026-12-21T08:11:25.261202",
+    "week_of": "12/21 - 1/3",
     "venues": [
       {
         "name": "Yahentamitsi",
         "schedule": {
           "Breakfast": {
-            "Mon 12/14": "7am-10:30am",
-            "Tue 12/15": "7am-10:30am",
-            "Wed 12/16": "7am-10:30am",
-            "Thu 12/17": "7am-10:30am",
-            "Fri 12/18": "7am-10:30am",
-            "Sat 12/19": "8am-10:30am",
-            "Sun 12/20": "10am-10:30am",
             "Mon 12/21": "7am-10:30am",
             "Tue 12/22": "Closed",
             "Wed 12/23": "Closed",
             "Thu 12/24": "Closed",
             "Fri 12/25": "Closed",
             "Sat 12/26": "Closed",
-            "Sun 12/27": "Closed"
+            "Sun 12/27": "Closed",
+            "Mon 12/28": "Closed",
+            "Tue 12/29": "Closed",
+            "Wed 12/30": "Closed",
+            "Thu 12/31": "Closed",
+            "Fri 1/1": "Closed",
+            "Sat 1/2": "Closed",
+            "Sun 1/3": "Closed"
           },
           "Lunch": {
-            "Mon 12/14": "10:30am-4pm",
-            "Tue 12/15": "10:30am-4pm",
-            "Wed 12/16": "10:30am-4pm",
-            "Thu 12/17": "10:30am-4pm",
-            "Fri 12/18": "10:30am-4pm",
-            "Sat 12/19": "10:30am-4pm",
-            "Sun 12/20": "10:30am-4pm",
             "Mon 12/21": "10:30am-3pm",
             "Tue 12/22": "Closed",
             "Wed 12/23": "Closed",
             "Thu 12/24": "Closed",
             "Fri 12/25": "Closed",
             "Sat 12/26": "Closed",
-            "Sun 12/27": "Closed"
+            "Sun 12/27": "Closed",
+            "Mon 12/28": "Closed",
+            "Tue 12/29": "Closed",
+            "Wed 12/30": "Closed",
+            "Thu 12/31": "Closed",
+            "Fri 1/1": "Closed",
+            "Sat 1/2": "Closed",
+            "Sun 1/3": "Closed"
           },
           "Dinner": {
-            "Mon 12/14": "4pm-9pm",
-            "Tue 12/15": "4pm-9pm",
-            "Wed 12/16": "4pm-9pm",
-            "Thu 12/17": "4pm-9pm",
-            "Fri 12/18": "4pm-9pm",
-            "Sat 12/19": "4pm-9pm",
-            "Sun 12/20": "4pm-9pm",
             "Mon 12/21": "Closed",
             "Tue 12/22": "Closed",
             "Wed 12/23": "Closed",
             "Thu 12/24": "Closed",
             "Fri 12/25": "Closed",
             "Sat 12/26": "Closed",
-            "Sun 12/27": "Closed"
+            "Sun 12/27": "Closed",
+            "Mon 12/28": "Closed",
+            "Tue 12/29": "Closed",
+            "Wed 12/30": "Closed",
+            "Thu 12/31": "Closed",
+            "Fri 1/1": "Closed",
+            "Sat 1/2": "Closed",
+            "Sun 1/3": "Closed"
           }
         }
       },
@@ -419,52 +419,52 @@
         "name": "South Campus",
         "schedule": {
           "Breakfast": {
-            "Mon 12/14": "7am-10:30am",
-            "Tue 12/15": "7am-10:30am",
-            "Wed 12/16": "7am-10:30am",
-            "Thu 12/17": "7am-10:30am",
-            "Fri 12/18": "7am-10:30am",
-            "Sat 12/19": "8am-10:30am",
-            "Sun 12/20": "10am-10:30am",
             "Mon 12/21": "7am-10:30am",
             "Tue 12/22": "Closed",
             "Wed 12/23": "Closed",
             "Thu 12/24": "Closed",
             "Fri 12/25": "Closed",
             "Sat 12/26": "Closed",
-            "Sun 12/27": "Closed"
+            "Sun 12/27": "Closed",
+            "Mon 12/28": "Closed",
+            "Tue 12/29": "Closed",
+            "Wed 12/30": "Closed",
+            "Thu 12/31": "Closed",
+            "Fri 1/1": "Closed",
+            "Sat 1/2": "Closed",
+            "Sun 1/3": "Closed"
           },
           "Lunch": {
-            "Mon 12/14": "10:30am-4pm",
-            "Tue 12/15": "10:30am-4pm",
-            "Wed 12/16": "10:30am-4pm",
-            "Thu 12/17": "10:30am-4pm",
-            "Fri 12/18": "10:30am-4pm",
-            "Sat 12/19": "10:30am-4pm",
-            "Sun 12/20": "10:30am-4pm",
             "Mon 12/21": "10:30am-3pm",
             "Tue 12/22": "Closed",
             "Wed 12/23": "Closed",
             "Thu 12/24": "Closed",
             "Fri 12/25": "Closed",
             "Sat 12/26": "Closed",
-            "Sun 12/27": "Closed"
+            "Sun 12/27": "Closed",
+            "Mon 12/28": "Closed",
+            "Tue 12/29": "Closed",
+            "Wed 12/30": "Closed",
+            "Thu 12/31": "Closed",
+            "Fri 1/1": "Closed",
+            "Sat 1/2": "Closed",
+            "Sun 1/3": "Closed"
           },
           "Dinner": {
-            "Mon 12/14": "4pm-9pm",
-            "Tue 12/15": "4pm-9pm",
-            "Wed 12/16": "4pm-9pm",
-            "Thu 12/17": "4pm-9pm",
-            "Fri 12/18": "4pm-9pm",
-            "Sat 12/19": "4pm-9pm",
-            "Sun 12/20": "4pm-9pm",
             "Mon 12/21": "Closed",
             "Tue 12/22": "Closed",
             "Wed 12/23": "Closed",
             "Thu 12/24": "Closed",
             "Fri 12/25": "Closed",
             "Sat 12/26": "Closed",
-            "Sun 12/27": "Closed"
+            "Sun 12/27": "Closed",
+            "Mon 12/28": "Closed",
+            "Tue 12/29": "Closed",
+            "Wed 12/30": "Closed",
+            "Thu 12/31": "Closed",
+            "Fri 1/1": "Closed",
+            "Sat 1/2": "Closed",
+            "Sun 1/3": "Closed"
           }
         }
       },
@@ -472,52 +472,52 @@
         "name": "251 North",
         "schedule": {
           "Breakfast": {
-            "Mon 12/14": "8am-10:30am",
-            "Tue 12/15": "8am-10:30am",
-            "Wed 12/16": "8am-10:30am",
-            "Thu 12/17": "8am-10:30am",
-            "Fri 12/18": "8am-10:30am",
-            "Sat 12/19": "8am-10:30am",
-            "Sun 12/20": "8am-10:30am",
             "Mon 12/21": "Closed",
             "Tue 12/22": "Closed",
             "Wed 12/23": "Closed",
             "Thu 12/24": "Closed",
             "Fri 12/25": "Closed",
             "Sat 12/26": "Closed",
-            "Sun 12/27": "Closed"
+            "Sun 12/27": "Closed",
+            "Mon 12/28": "Closed",
+            "Tue 12/29": "Closed",
+            "Wed 12/30": "Closed",
+            "Thu 12/31": "Closed",
+            "Fri 1/1": "Closed",
+            "Sat 1/2": "Closed",
+            "Sun 1/3": "Closed"
           },
           "Lunch": {
-            "Mon 12/14": "10:30am-4pm",
-            "Tue 12/15": "10:30am-4pm",
-            "Wed 12/16": "10:30am-4pm",
-            "Thu 12/17": "10:30am-4pm",
-            "Fri 12/18": "10:30am-4pm",
-            "Sat 12/19": "10:30am-4pm",
-            "Sun 12/20": "10:30am-4pm",
             "Mon 12/21": "Closed",
             "Tue 12/22": "Closed",
             "Wed 12/23": "Closed",
             "Thu 12/24": "Closed",
             "Fri 12/25": "Closed",
             "Sat 12/26": "Closed",
-            "Sun 12/27": "Closed"
+            "Sun 12/27": "Closed",
+            "Mon 12/28": "Closed",
+            "Tue 12/29": "Closed",
+            "Wed 12/30": "Closed",
+            "Thu 12/31": "Closed",
+            "Fri 1/1": "Closed",
+            "Sat 1/2": "Closed",
+            "Sun 1/3": "Closed"
           },
           "Dinner": {
-            "Mon 12/14": "4pm-10pm",
-            "Tue 12/15": "4pm-10pm",
-            "Wed 12/16": "4pm-10pm",
-            "Thu 12/17": "4pm-10pm",
-            "Fri 12/18": "4pm-7pm",
-            "Sat 12/19": "4pm-7pm",
-            "Sun 12/20": "4pm-7pm",
             "Mon 12/21": "Closed",
             "Tue 12/22": "Closed",
             "Wed 12/23": "Closed",
             "Thu 12/24": "Closed",
             "Fri 12/25": "Closed",
             "Sat 12/26": "Closed",
-            "Sun 12/27": "Closed"
+            "Sun 12/27": "Closed",
+            "Mon 12/28": "Closed",
+            "Tue 12/29": "Closed",
+            "Wed 12/30": "Closed",
+            "Thu 12/31": "Closed",
+            "Fri 1/1": "Closed",
+            "Sat 1/2": "Closed",
+            "Sun 1/3": "Closed"
           }
         }
       }
@@ -526,18 +526,18 @@
   "cafes": {
     "source": "UMD Cafes",
     "url": "https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=2021515491",
-    "last_updated": "2026-12-20T18:04:54.216522",
-    "week_of": "12/14 - 12/20",
+    "last_updated": "2026-12-21T08:11:25.771562",
+    "week_of": "12/21 - 12/27",
     "venues": [
       {
         "name": "Applause",
         "schedule": {
           "hours": {
-            "Mon": "8am-3pm",
-            "Tue": "8am-3pm",
-            "Wed": "8am-3pm",
-            "Thu": "8am-3pm",
-            "Fri": "8am-3pm",
+            "Mon": "8am-2pm",
+            "Tue": "Closed",
+            "Wed": "Closed",
+            "Thu": "Closed",
+            "Fri": "Closed",
             "Sat": "Closed",
             "Sun": "Closed"
           }
@@ -547,11 +547,11 @@
         "name": "Breakpoint",
         "schedule": {
           "hours": {
-            "Mon": "7:30am-4pm",
-            "Tue": "7:30am-4pm",
-            "Wed": "7:30am-4pm",
-            "Thu": "7:30am-4pm",
-            "Fri": "7:30am-3pm",
+            "Mon": "7:30am-2pm",
+            "Tue": "Closed",
+            "Wed": "Closed",
+            "Thu": "Closed",
+            "Fri": "Closed",
             "Sat": "Closed",
             "Sun": "Closed"
           }
@@ -561,11 +561,11 @@
         "name": "The Coffee Bar",
         "schedule": {
           "hours": {
-            "Mon": "8am-2pm",
-            "Tue": "8am-2pm",
-            "Wed": "8am-2pm",
-            "Thu": "8am-2pm",
-            "Fri": "8am-2pm",
+            "Mon": "8am-3pm",
+            "Tue": "8am-3pm",
+            "Wed": "8am-3pm",
+            "Thu": "8am-3pm",
+            "Fri": "Closed",
             "Sat": "Closed",
             "Sun": "Closed"
           }
@@ -590,10 +590,10 @@
         "schedule": {
           "hours": {
             "Mon": "8am-2pm",
-            "Tue": "8am-2pm",
-            "Wed": "8am-2pm",
-            "Thu": "8am-2pm",
-            "Fri": "8am-2pm",
+            "Tue": "Closed",
+            "Wed": "Closed",
+            "Thu": "Closed",
+            "Fri": "Closed",
             "Sat": "Closed",
             "Sun": "Closed"
           }
@@ -617,11 +617,11 @@
         "name": "Food for Thought",
         "schedule": {
           "hours": {
-            "Mon": "7:30am-6pm",
-            "Tue": "7:30am-6pm",
-            "Wed": "7:30am-6pm",
-            "Thu": "7:30am-6pm",
-            "Fri": "7:30am-3pm",
+            "Mon": "7:30am-2pm",
+            "Tue": "Closed",
+            "Wed": "Closed",
+            "Thu": "Closed",
+            "Fri": "Closed",
             "Sat": "Closed",
             "Sun": "Closed"
           }
@@ -631,13 +631,13 @@
         "name": "Footnotes",
         "schedule": {
           "hours": {
-            "Mon": "12am-11:59pm",
-            "Tue": "12am-11:59pm",
-            "Wed": "12am-11:59pm",
-            "Thu": "12am-11:59pm",
-            "Fri": "12am-7pm",
+            "Mon": "10am-2pm",
+            "Tue": "Closed",
+            "Wed": "Closed",
+            "Thu": "Closed",
+            "Fri": "Closed",
             "Sat": "Closed",
-            "Sun": "12pm-5pm"
+            "Sun": "Closed"
           }
         }
       },
@@ -645,11 +645,11 @@
         "name": "Quantum",
         "schedule": {
           "hours": {
-            "Mon": "8am-3pm",
-            "Tue": "8am-3pm",
-            "Wed": "8am-3pm",
-            "Thu": "8am-3pm",
-            "Fri": "8am-3pm",
+            "Mon": "8am-2pm",
+            "Tue": "Closed",
+            "Wed": "Closed",
+            "Thu": "Closed",
+            "Fri": "Closed",
             "Sat": "Closed",
             "Sun": "Closed"
           }
@@ -660,10 +660,10 @@
         "schedule": {
           "hours": {
             "Mon": "7:30am-2pm",
-            "Tue": "7:30am-2pm",
-            "Wed": "7:30am-2pm",
-            "Thu": "7:30am-2pm",
-            "Fri": "7:30am-2pm",
+            "Tue": "Closed",
+            "Wed": "Closed",
+            "Thu": "Closed",
+            "Fri": "Closed",
             "Sat": "Closed",
             "Sun": "Closed"
           }
@@ -687,13 +687,13 @@
         "name": "Sneaker’s",
         "schedule": {
           "hours": {
-            "Mon": "10am-10pm",
-            "Tue": "10am-10pm",
-            "Wed": "10am-10pm",
-            "Thu": "10am-10pm",
-            "Fri": "10am-7pm",
-            "Sat": "2pm-7pm",
-            "Sun": "2pm-7pm"
+            "Mon": "10am-6pm",
+            "Tue": "10am-6pm",
+            "Wed": "Closed",
+            "Thu": "Closed",
+            "Fri": "Closed",
+            "Sat": "Closed",
+            "Sun": "TBD"
           }
         }
       }
@@ -702,27 +702,27 @@
   "stamp": {
     "source": "UMD Stamp Dining",
     "url": "https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=57096019",
-    "last_updated": "2026-12-20T18:04:54.849417",
-    "week_of": "12/14 - 12/27",
+    "last_updated": "2026-12-21T08:11:26.337260",
+    "week_of": "12/21 - 1/3",
     "venues": [
       {
         "name": "Chick-fil-A",
         "schedule": {
           "hours": {
-            "Mon 12/14": "8:30am-8:30pm",
-            "Tue 12/15": "8:30am-8:30pm",
-            "Wed 12/16": "8:30am-8:30pm",
-            "Thu 12/17": "8:30am-7pm",
-            "Fri 12/18": "8:30am-7pm",
-            "Sat 12/19": "8:30am-7pm",
-            "Sun 12/20": "Closed",
             "Mon 12/21": "8:30am-3:30pm",
             "Tue 12/22": "8:30am-3:30pm",
             "Wed 12/23": "8:30am-3:30pm",
             "Thu 12/24": "Closed",
             "Fri 12/25": "Closed",
             "Sat 12/26": "Closed",
-            "Sun 12/27": "Closed"
+            "Sun 12/27": "Closed",
+            "Mon 12/28": "Closed",
+            "Tue 12/29": "Closed",
+            "Wed 12/30": "Closed",
+            "Thu 12/31": "Closed",
+            "Fri 1/1": "Closed",
+            "Sat 1/2": "Closed",
+            "Sun 1/3": "Closed"
           }
         }
       },
@@ -730,20 +730,20 @@
         "name": "The Coffee Bar",
         "schedule": {
           "hours": {
-            "Mon 12/14": "8am-5pm",
-            "Tue 12/15": "8am-5pm",
-            "Wed 12/16": "8am-5pm",
-            "Thu 12/17": "8am-4pm",
-            "Fri 12/18": "8am-3pm",
-            "Sat 12/19": "Closed",
-            "Sun 12/20": "Closed",
             "Mon 12/21": "8am-3pm",
             "Tue 12/22": "8am-3pm",
             "Wed 12/23": "8am-3pm",
             "Thu 12/24": "Closed",
             "Fri 12/25": "Closed",
             "Sat 12/26": "Closed",
-            "Sun 12/27": "Closed"
+            "Sun 12/27": "Closed",
+            "Mon 12/28": "Closed",
+            "Tue 12/29": "Closed",
+            "Wed 12/30": "Closed",
+            "Thu 12/31": "Closed",
+            "Fri 1/1": "Closed",
+            "Sat 1/2": "Closed",
+            "Sun 1/3": "Closed"
           }
         }
       },
@@ -751,20 +751,20 @@
         "name": "Maryland Dairy",
         "schedule": {
           "hours": {
-            "Mon 12/14": "12pm-6:30pm",
-            "Tue 12/15": "12pm-6:30pm",
-            "Wed 12/16": "12pm-6:30pm",
-            "Thu 12/17": "12pm-6:30pm",
-            "Fri 12/18": "12pm-6:30pm",
-            "Sat 12/19": "Closed",
-            "Sun 12/20": "Closed",
             "Mon 12/21": "Closed",
             "Tue 12/22": "Closed",
             "Wed 12/23": "Closed",
             "Thu 12/24": "Closed",
             "Fri 12/25": "Closed",
             "Sat 12/26": "Closed",
-            "Sun 12/27": "Closed"
+            "Sun 12/27": "Closed",
+            "Mon 12/28": "Closed",
+            "Tue 12/29": "Closed",
+            "Wed 12/30": "Closed",
+            "Thu 12/31": "Closed",
+            "Fri 1/1": "Closed",
+            "Sat 1/2": "Closed",
+            "Sun 1/3": "Closed"
           }
         }
       },
@@ -772,20 +772,20 @@
         "name": "Panera Bread",
         "schedule": {
           "hours": {
-            "Mon 12/14": "8:30am-7:30pm",
-            "Tue 12/15": "8:30am-7:30pm",
-            "Wed 12/16": "8:30am-7:30pm",
-            "Thu 12/17": "8:30am-2pm",
-            "Fri 12/18": "8:30am-2pm",
-            "Sat 12/19": "Closed",
-            "Sun 12/20": "Closed",
             "Mon 12/21": "Closed",
             "Tue 12/22": "Closed",
             "Wed 12/23": "Closed",
             "Thu 12/24": "Closed",
             "Fri 12/25": "Closed",
             "Sat 12/26": "Closed",
-            "Sun 12/27": "Closed"
+            "Sun 12/27": "Closed",
+            "Mon 12/28": "Closed",
+            "Tue 12/29": "Closed",
+            "Wed 12/30": "Closed",
+            "Thu 12/31": "Closed",
+            "Fri 1/1": "Closed",
+            "Sat 1/2": "Closed",
+            "Sun 1/3": "Closed"
           }
         }
       },
@@ -793,20 +793,20 @@
         "name": "Subway",
         "schedule": {
           "hours": {
-            "Mon 12/14": "11am-7pm",
-            "Tue 12/15": "11am-7pm",
-            "Wed 12/16": "11am-7pm",
-            "Thu 12/17": "Closed",
-            "Fri 12/18": "Closed",
-            "Sat 12/19": "Closed",
-            "Sun 12/20": "Closed",
             "Mon 12/21": "Closed",
             "Tue 12/22": "Closed",
             "Wed 12/23": "Closed",
             "Thu 12/24": "Closed",
             "Fri 12/25": "Closed",
             "Sat 12/26": "Closed",
-            "Sun 12/27": "Closed"
+            "Sun 12/27": "Closed",
+            "Mon 12/28": "Closed",
+            "Tue 12/29": "Closed",
+            "Wed 12/30": "Closed",
+            "Thu 12/31": "Closed",
+            "Fri 1/1": "Closed",
+            "Sat 1/2": "Closed",
+            "Sun 1/3": "Closed"
           }
         }
       },
@@ -814,20 +814,20 @@
         "name": "Qdoba",
         "schedule": {
           "hours": {
-            "Mon 12/14": "11am-8pm",
-            "Tue 12/15": "11am-8pm",
-            "Wed 12/16": "11am-8pm",
-            "Thu 12/17": "11am-7pm",
-            "Fri 12/18": "11am-3:30pm",
-            "Sat 12/19": "Closed",
-            "Sun 12/20": "Closed",
             "Mon 12/21": "11am-3:30pm",
             "Tue 12/22": "11am-3:30pm",
             "Wed 12/23": "11am-3:30pm",
             "Thu 12/24": "Closed",
             "Fri 12/25": "Closed",
             "Sat 12/26": "Closed",
-            "Sun 12/27": "Closed"
+            "Sun 12/27": "Closed",
+            "Mon 12/28": "Closed",
+            "Tue 12/29": "Closed",
+            "Wed 12/30": "Closed",
+            "Thu 12/31": "Closed",
+            "Fri 1/1": "Closed",
+            "Sat 1/2": "Closed",
+            "Sun 1/3": "Closed"
           }
         }
       },
@@ -835,20 +835,20 @@
         "name": "Union Pizza",
         "schedule": {
           "hours": {
-            "Mon 12/14": "11am-7pm",
-            "Tue 12/15": "11am-7pm",
-            "Wed 12/16": "11am-7pm",
-            "Thu 12/17": "Closed",
-            "Fri 12/18": "Closed",
-            "Sat 12/19": "Closed",
-            "Sun 12/20": "Closed",
             "Mon 12/21": "Closed",
             "Tue 12/22": "Closed",
             "Wed 12/23": "Closed",
             "Thu 12/24": "Closed",
             "Fri 12/25": "Closed",
             "Sat 12/26": "Closed",
-            "Sun 12/27": "Closed"
+            "Sun 12/27": "Closed",
+            "Mon 12/28": "Closed",
+            "Tue 12/29": "Closed",
+            "Wed 12/30": "Closed",
+            "Thu 12/31": "Closed",
+            "Fri 1/1": "Closed",
+            "Sat 1/2": "Closed",
+            "Sun 1/3": "Closed"
           }
         }
       }
