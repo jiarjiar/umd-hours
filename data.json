@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T08:11:24.383860",
-  "generated_at_readable": "2026-12-21 08:11:24 ",
+  "generated_at": "2026-12-21T21:54:45.257276",
+  "generated_at_readable": "2026-12-21 21:54:45 ",
   "week_dates": [
     {
       "date": "2026-12-21",
@@ -33,117 +33,9 @@
   ],
   "natatorium": {
     "source": "https://recwell.umd.edu/facility-alerts",
-    "last_updated": "2026-12-21T08:11:24.733633",
+    "last_updated": "2026-12-21T21:54:45.597257",
     "alerts": [],
     "tables": [
-      {
-        "headers": [
-          "Facility",
-          "December 15",
-          "December 16",
-          "December 17",
-          "December 18",
-          "December 19"
-        ],
-        "rows": [
-          {
-            "facility": "Eppley Recreation Center (ERC)",
-            "December 15": "6am to 10pm",
-            "December 16": "6am to 10pm",
-            "December 17": "6am to 10pm",
-            "December 18": "6am to 8pm",
-            "December 19": "8am to 8pm"
-          },
-          {
-            "facility": "Natatorium (ERC)",
-            "December 15": "6am to 9:30pm",
-            "December 16": "6am to 9:30pm",
-            "December 17": "6am to 9:30pm",
-            "December 18": "6am to 7:30pm",
-            "December 19": "8am to 7:30pm"
-          },
-          {
-            "facility": "Bouldering Zone (ERC)",
-            "December 15": "2pm to 10pm",
-            "December 16": "2pm to 10pm",
-            "December 17": "2pm to 10pm",
-            "December 18": "2pm to 10pm",
-            "December 19": "2pm to 8pm"
-          },
-          {
-            "facility": "Ritchie Coliseum",
-            "December 15": "6am to 9pm",
-            "December 16": "6am to 9pm",
-            "December 17": "6am to 9pm",
-            "December 18": "closed",
-            "December 19": "closed"
-          },
-          {
-            "facility": "Severn Building Fitness Center",
-            "December 15": "11am to 6pm",
-            "December 16": "11am to 6pm",
-            "December 17": "11am to 6pm",
-            "December 18": "11am to 6pm",
-            "December 19": "closed"
-          },
-          {
-            "facility": "Terps Esports Center",
-            "December 15": "2pm to 10pm",
-            "December 16": "2pm to 10pm",
-            "December 17": "2pm to 10pm",
-            "December 18": "2pm to 8pm",
-            "December 19": "2pm to 8pm"
-          },
-          {
-            "facility": "Adventure Program Rental Desk (ERC)",
-            "December 15": "closed",
-            "December 16": "closed",
-            "December 17": "closed",
-            "December 18": "closed",
-            "December 19": "closed"
-          },
-          {
-            "facility": "Bike Shop (Cole Student Activities Building)",
-            "December 15": "closed",
-            "December 16": "closed",
-            "December 17": "closed",
-            "December 18": "closed",
-            "December 19": "closed"
-          },
-          {
-            "facility": "Reckord Armory",
-            "December 15": "closed",
-            "December 16": "closed",
-            "December 17": "closed",
-            "December 18": "closed",
-            "December 19": "closed"
-          },
-          {
-            "facility": "School of Public Health Fitness Center",
-            "December 15": "closed",
-            "December 16": "closed",
-            "December 17": "closed",
-            "December 18": "closed",
-            "December 19": "closed"
-          },
-          {
-            "facility": "School of Public Health Weight Room",
-            "December 15": "closed",
-            "December 16": "closed",
-            "December 17": "closed",
-            "December 18": "closed",
-            "December 19": "closed"
-          },
-          {
-            "facility": "School of Public Health Gym (Volleyball Open Rec)",
-            "December 15": "closed",
-            "December 16": "closed",
-            "December 17": "closed",
-            "December 18": "closed",
-            "December 19": "closed"
-          }
-        ]
-      },
       {
         "headers": [
           "Facility",
@@ -181,9 +73,9 @@
           {
             "facility": "Severn Building Fitness Center",
             "December 20": "closed",
-            "December 21": "11am to 6pm",
-            "December 22": "11am to 6pm",
-            "December 23": "11am to 6pm",
+            "December 21": "11am to 1:30pm",
+            "December 22": "11am to 1:30pm",
+            "December 23": "11am to 1:30pm",
             "December 24 to January 3": "closed"
           },
           {
@@ -359,7 +251,7 @@
   "dining_halls": {
     "source": "UMD Dining Halls",
     "url": "https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=479022338",
-    "last_updated": "2026-12-21T08:11:25.261202",
+    "last_updated": "2026-12-21T21:54:46.356156",
     "week_of": "12/21 - 1/3",
     "venues": [
       {
@@ -526,7 +418,7 @@
   "cafes": {
     "source": "UMD Cafes",
     "url": "https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=2021515491",
-    "last_updated": "2026-12-21T08:11:25.771562",
+    "last_updated": "2026-12-21T21:54:46.950078",
     "week_of": "12/21 - 12/27",
     "venues": [
       {
@@ -702,7 +594,7 @@
   "stamp": {
     "source": "UMD Stamp Dining",
     "url": "https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=57096019",
-    "last_updated": "2026-12-21T08:11:26.337260",
+    "last_updated": "2026-12-21T21:54:47.527655",
     "week_of": "12/21 - 1/3",
     "venues": [
       {
