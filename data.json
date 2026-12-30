@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T08:51:33.785057",
-  "generated_at_readable": "2026-12-30 08:51:33 ",
+  "generated_at": "2026-12-30T20:30:19.747572",
+  "generated_at_readable": "2026-12-30 20:30:19 ",
   "week_dates": [
     {
       "date": "2026-12-28",
@@ -33,7 +33,7 @@
   ],
   "natatorium": {
     "source": "https://recwell.umd.edu/facility-alerts",
-    "last_updated": "2026-12-30T08:51:33.924835",
+    "last_updated": "2026-12-30T20:30:19.914777",
     "alerts": [],
     "tables": [
       {
@@ -251,7 +251,7 @@
   "dining_halls": {
     "source": "UMD Dining Halls",
     "url": "https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=479022338",
-    "last_updated": "2026-12-30T08:51:34.986962",
+    "last_updated": "2026-12-30T20:30:20.580954",
     "week_of": "12/28 - 1/10",
     "venues": [
       {
@@ -418,7 +418,7 @@
   "cafes": {
     "source": "UMD Cafes",
     "url": "https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=2021515491",
-    "last_updated": "2026-12-30T08:51:35.739723",
+    "last_updated": "2026-12-30T20:30:21.098005",
     "week_of": "12/28 - 1/3",
     "venues": [
       {
@@ -594,7 +594,7 @@
   "stamp": {
     "source": "UMD Stamp Dining",
     "url": "https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=57096019",
-    "last_updated": "2026-12-30T08:51:36.729190",
+    "last_updated": "2026-12-30T20:30:21.632401",
     "week_of": "12/28 - 1/10",
     "venues": [
       {
